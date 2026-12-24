@@ -1,0 +1,51 @@
+﻿{
+  "ok": true,
+  "stats": {
+    "source_files": 1880,
+    "tracked_files": 1880,
+    "project_roots": [
+      ".codebuddy",
+      "2026赢科",
+      "Clippings"
+    ],
+    "md_total": 3530,
+    "source_notes": 356,
+    "content_notes": 1896,
+    "evidence_notes": 22,
+    "topic_notes": 94,
+    "directory_indexes": 46,
+    "company_dirs": 1,
+    "shared_files": 174,
+    "company_files": 1697,
+    "unresolved_files": 9,
+    "broken_links": 0,
+    "ambiguous_links": 0,
+    "placeholder_content": 0,
+    "valid_companies": [
+      "待识别企业",
+      "赢科"
+    ]
+  },
+  "findings": [],
+  "samples": {
+    "missing_from_tracked": [],
+    "extra_in_tracked": [],
+    "broken_links": [],
+    "ambiguous_links": [],
+    "missing_content_from_meta": [],
+    "missing_content_page": [],
+    "source_without_content": [],
+    "content_without_topic": [],
+    "placeholder_content": [],
+    "source_without_company": [],
+    "content_without_company": [],
+    "evidence_without_company": [],
+    "invalid_project_root": [],
+    "invalid_source_zone": [],
+    "invalid_material_scope": [],
+    "invalid_scope_match_type": [],
+    "invalid_company_status": [],
+    "invalid_shared_binding": [],
+    "invalid_unresolved_binding": []
+  }
+}

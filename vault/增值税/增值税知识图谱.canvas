@@ -1,0 +1,651 @@
+{
+  "nodes": [
+    {
+      "id": "edc2baecf023a21f",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 2240,
+      "height": 260,
+      "label": "① 法规政策层",
+      "color": "1"
+    },
+    {
+      "id": "47338d25ff2458fe",
+      "type": "group",
+      "x": 0,
+      "y": 320,
+      "width": 2240,
+      "height": 260,
+      "label": "② 专题层",
+      "color": "6"
+    },
+    {
+      "id": "175d0e42ae1d2081",
+      "type": "group",
+      "x": 0,
+      "y": 640,
+      "width": 2240,
+      "height": 380,
+      "label": "③ 内容页层",
+      "color": "5"
+    },
+    {
+      "id": "119a98ebafc8e542",
+      "type": "group",
+      "x": 0,
+      "y": 1080,
+      "width": 2240,
+      "height": 340,
+      "label": "④ 来源材料层",
+      "color": "2"
+    },
+    {
+      "id": "882a87ff27e53548",
+      "type": "group",
+      "x": 0,
+      "y": 1480,
+      "width": 2240,
+      "height": 260,
+      "label": "⑤ 索引导航层",
+      "color": "4"
+    },
+    {
+      "id": "b4ac425c0b8dc3c2",
+      "type": "text",
+      "x": 1760,
+      "y": 0,
+      "width": 480,
+      "height": 560,
+      "text": "# 图谱规则（agent.md 配套）\n\n1. 分层：法规政策 → 专题 → 内容页 → 来源材料 → 索引导航\n2. **不连接 `05 企业专区` 的企业材料**（税种 × 企业交叉图另行规划）\n3. 新增一篇增值税材料：建内容页 + 来源页 → 挂到专题 → 在本图补节点\n4. 每个税种一张图谱，总览图放 `00 总索引`",
+      "color": "3"
+    },
+    {
+      "id": "1071cf439affb81f",
+      "type": "file",
+      "x": 60,
+      "y": 60,
+      "width": 400,
+      "height": 150,
+      "file": "01 法规政策与案例/MOC-法规政策与案例.md",
+      "color": "1"
+    },
+    {
+      "id": "3573d414159ca55d",
+      "type": "text",
+      "x": 560,
+      "y": 60,
+      "width": 560,
+      "height": 160,
+      "text": "# 法规政策层\n\n增值税相关法规、政策、表样的归集入口。\n新增政策材料：先入每日追加文件，再生成内容页/来源页到本层。",
+      "color": "1"
+    },
+    {
+      "id": "a6e31ab6803dabea",
+      "type": "file",
+      "x": 60,
+      "y": 380,
+      "width": 460,
+      "height": 160,
+      "file": "增值税/专题-税务申报与征管指引.md",
+      "color": "6"
+    },
+    {
+      "id": "7eeb4fdd46488104",
+      "type": "text",
+      "x": 620,
+      "y": 380,
+      "width": 520,
+      "height": 160,
+      "text": "# 专题层\n\n同一业务主题把来源页与内容页串起来。\n新增专题命名：专题-主题名。",
+      "color": "6"
+    },
+    {
+      "id": "2fa3cd93eaecaaca",
+      "type": "file",
+      "x": 60,
+      "y": 700,
+      "width": 480,
+      "height": 260,
+      "file": "增值税/内容-新申报表标样-72e511bd.md",
+      "color": "5"
+    },
+    {
+      "id": "78944d579e600c3e",
+      "type": "file",
+      "x": 600,
+      "y": 700,
+      "width": 500,
+      "height": 260,
+      "file": "增值税/内容-2026.08.26新版增值税申报表改革与填报指引-f193a6d8.md",
+      "color": "5"
+    },
+    {
+      "id": "506346ede0617d89",
+      "type": "file",
+      "x": 1140,
+      "y": 700,
+      "width": 480,
+      "height": 260,
+      "file": "增值税/内容-2026.08.26电子税务局功能升级与办税指引-137c8261.md",
+      "color": "5"
+    },
+    {
+      "id": "b0b72496ce7319dd",
+      "type": "file",
+      "x": 60,
+      "y": 1140,
+      "width": 480,
+      "height": 240,
+      "file": "增值税/来源-新申报表标样.md",
+      "color": "2"
+    },
+    {
+      "id": "c506093d165136ab",
+      "type": "file",
+      "x": 600,
+      "y": 1140,
+      "width": 500,
+      "height": 240,
+      "file": "90 来源材料索引/法规政策与案例/来源-2026.08.26新版增值税申报表改革与填报指引.md",
+      "color": "2"
+    },
+    {
+      "id": "5d746567139fb515",
+      "type": "file",
+      "x": 1140,
+      "y": 1140,
+      "width": 480,
+      "height": 240,
+      "file": "90 来源材料索引/法规政策与案例/来源-2026.08.26电子税务局功能升级与办税指引.md",
+      "color": "2"
+    },
+    {
+      "id": "5567351cbaa5ad5e",
+      "type": "file",
+      "x": 60,
+      "y": 1540,
+      "width": 400,
+      "height": 150,
+      "file": "增值税/MOC-增值税.md",
+      "color": "4"
+    },
+    {
+      "id": "8d40813f8095ba74",
+      "type": "file",
+      "x": 560,
+      "y": 1540,
+      "width": 400,
+      "height": 150,
+      "file": "00 总索引/MOC-总索引.md",
+      "color": "4"
+    },
+    {
+      "id": "ff0589b93261defa",
+      "type": "file",
+      "x": 1060,
+      "y": 1540,
+      "width": 400,
+      "height": 150,
+      "file": "MOC总索引.md",
+      "color": "4"
+    },
+    {
+      "id": "a3f1c2d4e5b60718",
+      "type": "file",
+      "x": 1680,
+      "y": 380,
+      "width": 480,
+      "height": 160,
+      "file": "增值税/专题-增值税法与配套政策.md",
+      "color": "6"
+    },
+    {
+      "id": "b7e2f3a4c5d60912",
+      "type": "file",
+      "x": 1680,
+      "y": 700,
+      "width": 480,
+      "height": 260,
+      "file": "增值税/内容-2026.11.06增值税法配套政策官方解读汇编-8f0c4a56.md",
+      "color": "5"
+    },
+    {
+      "id": "c9d4e5f6a7b80213",
+      "type": "file",
+      "x": 1680,
+      "y": 1140,
+      "width": 480,
+      "height": 240,
+      "file": "增值税/来源-2026.11.06增值税法配套政策官方解读汇编.md",
+      "color": "2"
+    },
+    {
+      "id": "7a1b2c3d4e5f00a1",
+      "type": "file",
+      "x": 2400,
+      "y": 700,
+      "width": 480,
+      "height": 220,
+      "file": "增值税/内容-2026.11.06代扣代缴自然人增值税管理办法-c45d1878.md",
+      "color": "5"
+    },
+    {
+      "id": "8b2c3d4e5f6a01b2",
+      "type": "file",
+      "x": 2400,
+      "y": 1140,
+      "width": 480,
+      "height": 200,
+      "file": "增值税/来源-2026.11.06代扣代缴自然人增值税管理办法.md",
+      "color": "2"
+    },
+    {
+      "id": "3a4b5c6d7e8f0a1b",
+      "type": "file",
+      "x": 3120,
+      "y": 700,
+      "width": 480,
+      "height": 220,
+      "file": "增值税/内容-2026.11.06增值税法十大核心规则速记-7b2c46e2.md",
+      "color": "5"
+    },
+    {
+      "id": "5b6c7d8e9f0a1b2c",
+      "type": "file",
+      "x": 3120,
+      "y": 1140,
+      "width": 480,
+      "height": 200,
+      "file": "增值税/来源-2026.11.06增值税法十大核心规则速记.md",
+      "color": "2"
+    },
+    {
+      "id": "6a7b8c9d0e1f2a3b",
+      "type": "file",
+      "x": 3840,
+      "y": 700,
+      "width": 480,
+      "height": 220,
+      "file": "增值税/内容-2026.11.06代扣代缴自然人增值税管理办法9大高频问题解答-3a06930c.md",
+      "color": "5"
+    },
+    {
+      "id": "8c9d0e1f2a3b4c5d",
+      "type": "file",
+      "x": 3840,
+      "y": 1140,
+      "width": 480,
+      "height": 200,
+      "file": "增值税/来源-2026.11.06代扣代缴自然人增值税管理办法9大高频问题解答.md",
+      "color": "2"
+    },
+    {
+      "id": "c1d2e3f4a5b60001",
+      "type": "file",
+      "x": 4560,
+      "y": 700,
+      "width": 480,
+      "height": 220,
+      "file": "增值税/内容-2026.11.10税收征收管理法修订草案全文.md",
+      "color": "5"
+    },
+    {
+      "id": "c1d2e3f4a5b60002",
+      "type": "file",
+      "x": 4560,
+      "y": 1140,
+      "width": 480,
+      "height": 200,
+      "file": "增值税/来源-2026.11.10税收征收管理法修订草案全文.md",
+      "color": "2"
+    },
+    {
+      "id": "c1d2e3f4a5b60003",
+      "type": "file",
+      "x": 5160,
+      "y": 700,
+      "width": 480,
+      "height": 220,
+      "file": "增值税/内容-2026.11.10增值税法劳务派遣行业实操.md",
+      "color": "5"
+    },
+    {
+      "id": "c1d2e3f4a5b60004",
+      "type": "file",
+      "x": 5160,
+      "y": 1140,
+      "width": 480,
+      "height": 200,
+      "file": "增值税/来源-2026.11.10增值税法劳务派遣行业实操.md",
+      "color": "2"
+    },
+    {
+      "id": "7e8373f726d06040",
+      "type": "file",
+      "file": "增值税/内容-上海公司股权转让-工商篇.md",
+      "x": 5680,
+      "y": 1780,
+      "width": 500,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "0261a869fa7be778",
+      "type": "file",
+      "file": "增值税/来源-上海公司股权转让-工商篇.md",
+      "x": 5680,
+      "y": 2220,
+      "width": 500,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "e38c543ab8a138de",
+      "type": "file",
+      "file": "增值税/内容-增值税与企业所得税申报收入不一致-时间性政策性统计口径差异厘清.md",
+      "x": 5680,
+      "y": 2020,
+      "width": 500,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "9968aa5fa56c262a",
+      "type": "file",
+      "file": "增值税/来源-增值税与企业所得税申报收入不一致-时间性政策性统计口径差异厘清.md",
+      "x": 5680,
+      "y": 2460,
+      "width": 500,
+      "height": 400,
+      "color": "2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "4dca4bc4f2efb7cc",
+      "fromNode": "b0b72496ce7319dd",
+      "toNode": "2fa3cd93eaecaaca",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "64136a76881ce652",
+      "fromNode": "c506093d165136ab",
+      "toNode": "78944d579e600c3e",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "97246ac5c97e068d",
+      "fromNode": "5d746567139fb515",
+      "toNode": "506346ede0617d89",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "57a0df67f3a29d27",
+      "fromNode": "2fa3cd93eaecaaca",
+      "toNode": "a6e31ab6803dabea",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "422559c4628abd9f",
+      "fromNode": "78944d579e600c3e",
+      "toNode": "a6e31ab6803dabea",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "8ab52d9345ad09e9",
+      "fromNode": "506346ede0617d89",
+      "toNode": "a6e31ab6803dabea",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "974a3574f230504e",
+      "fromNode": "78944d579e600c3e",
+      "toNode": "2fa3cd93eaecaaca",
+      "fromEnd": "arrow",
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "配套阅读（表样 ↔ 改革指引）",
+      "color": "4"
+    },
+    {
+      "id": "5bc6e60ff10acd09",
+      "fromNode": "a6e31ab6803dabea",
+      "toNode": "1071cf439affb81f",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属层级"
+    },
+    {
+      "id": "b012638e9f7f27f5",
+      "fromNode": "a6e31ab6803dabea",
+      "toNode": "5567351cbaa5ad5e",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "税种归属"
+    },
+    {
+      "id": "c3b8f28068090f06",
+      "fromNode": "5567351cbaa5ad5e",
+      "toNode": "8d40813f8095ba74",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "税种分区入口"
+    },
+    {
+      "id": "f766ba4dbb8556e9",
+      "fromNode": "5567351cbaa5ad5e",
+      "toNode": "ff0589b93261defa",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "回到总索引"
+    },
+    {
+      "id": "99a4c1ce3616be4a",
+      "fromNode": "1071cf439affb81f",
+      "toNode": "8d40813f8095ba74",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "回到总索引"
+    },
+    {
+      "id": "e1a2b3c4d5e60711",
+      "fromNode": "c9d4e5f6a7b80213",
+      "toNode": "b7e2f3a4c5d60912",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "e2b3c4d5e6f70822",
+      "fromNode": "b7e2f3a4c5d60912",
+      "toNode": "a3f1c2d4e5b60718",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "e3c4d5e6f7a80933",
+      "fromNode": "a3f1c2d4e5b60718",
+      "toNode": "1071cf439affb81f",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属层级"
+    },
+    {
+      "id": "e4d5e6f7a8b90a44",
+      "fromNode": "a3f1c2d4e5b60718",
+      "toNode": "5567351cbaa5ad5e",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "税种归属"
+    },
+    {
+      "id": "e5f6a7b8c9d00556",
+      "fromNode": "8b2c3d4e5f6a01b2",
+      "toNode": "7a1b2c3d4e5f00a1",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "e6f7a8b9c0d10667",
+      "fromNode": "7a1b2c3d4e5f00a1",
+      "toNode": "a3f1c2d4e5b60718",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "e7f8a9b0c1d20778",
+      "fromNode": "5b6c7d8e9f0a1b2c",
+      "toNode": "3a4b5c6d7e8f0a1b",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "e8a9b0c1d2e30889",
+      "fromNode": "3a4b5c6d7e8f0a1b",
+      "toNode": "a3f1c2d4e5b60718",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "e9a0b1c2d3e40990",
+      "fromNode": "8c9d0e1f2a3b4c5d",
+      "toNode": "6a7b8c9d0e1f2a3b",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "e0a1b2c3d4e50aa1",
+      "fromNode": "6a7b8c9d0e1f2a3b",
+      "toNode": "a3f1c2d4e5b60718",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "d2e3f4a5b6c70001",
+      "fromNode": "c1d2e3f4a5b60002",
+      "toNode": "c1d2e3f4a5b60001",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "d2e3f4a5b6c70002",
+      "fromNode": "c1d2e3f4a5b60001",
+      "toNode": "a6e31ab6803dabea",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "d2e3f4a5b6c70003",
+      "fromNode": "c1d2e3f4a5b60004",
+      "toNode": "c1d2e3f4a5b60003",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "d2e3f4a5b6c70004",
+      "fromNode": "c1d2e3f4a5b60003",
+      "toNode": "a3f1c2d4e5b60718",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "22692c5df3592588",
+      "fromNode": "0261a869fa7be778",
+      "toNode": "7e8373f726d06040",
+      "label": "对应内容页"
+    },
+    {
+      "id": "423304c65f180820",
+      "fromNode": "7e8373f726d06040",
+      "toNode": "a6e31ab6803dabea",
+      "label": "所属专题"
+    },
+    {
+      "id": "c76f73577b40c068",
+      "fromNode": "9968aa5fa56c262a",
+      "toNode": "e38c543ab8a138de",
+      "label": "对应内容页"
+    },
+    {
+      "id": "329813810c307bdc",
+      "fromNode": "e38c543ab8a138de",
+      "toNode": "a6e31ab6803dabea",
+      "label": "所属专题"
+    }
+  ]
+}

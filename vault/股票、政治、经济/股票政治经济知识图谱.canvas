@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "id": "spe00000000000001",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 2240,
+      "height": 260,
+      "label": "① 观察主题层（股票/政治/经济）",
+      "color": "1"
+    },
+    {
+      "id": "spe00000000000002",
+      "type": "group",
+      "x": 0,
+      "y": 320,
+      "width": 2240,
+      "height": 340,
+      "label": "② 内容页层",
+      "color": "5"
+    },
+    {
+      "id": "spe00000000000003",
+      "type": "group",
+      "x": 0,
+      "y": 720,
+      "width": 2240,
+      "height": 300,
+      "label": "③ 来源材料层",
+      "color": "2"
+    },
+    {
+      "id": "spe00000000000004",
+      "type": "group",
+      "x": 0,
+      "y": 1080,
+      "width": 2240,
+      "height": 260,
+      "label": "④ 索引导航层",
+      "color": "4"
+    },
+    {
+      "id": "spe00000000000005",
+      "type": "text",
+      "x": 1760,
+      "y": 0,
+      "width": 480,
+      "height": 560,
+      "text": "# 图谱规则\n\n1. 分层：观察主题 → 内容页 → 来源材料 → 索引导航\n2. 与财税库交叉的主题（股权激励个税、证券印花税等）归财税库，此处仅 wikilink 互链，不重复存档\n3. 首批材料挂 [[专题-股票政治经济动态与政策观察]]，规模化后按主题拆专题\n4. 分类规则：项目任务规则.md 步骤1.5（库级分流）",
+      "color": "3"
+    },
+    {
+      "id": "spe00000000000006",
+      "type": "text",
+      "x": 60,
+      "y": 60,
+      "width": 560,
+      "height": 160,
+      "text": "# 观察主题层\n\n三个子主题方向：\n- 股票：行情、财报点评、上市制度\n- 政治：地缘博弈、国际关系\n- 经济：货币政策、宏观数据、产业周期\n\n首批材料平铺挂 MOC，超20篇后拆子目录。",
+      "color": "1"
+    },
+    {
+      "id": "spe00000000000007",
+      "type": "file",
+      "x": 60,
+      "y": 1140,
+      "width": 400,
+      "height": 150,
+      "file": "股票、政治、经济/MOC-股票、政治、经济.md",
+      "color": "4"
+    },
+    {
+      "id": "spe00000000000008",
+      "type": "file",
+      "x": 560,
+      "y": 1140,
+      "width": 400,
+      "height": 150,
+      "file": "股票、政治、经济/专题-股票政治经济动态与政策观察.md",
+      "color": "4"
+    },
+    {
+      "id": "spe00000000000009",
+      "type": "file",
+      "x": 1060,
+      "y": 1140,
+      "width": 400,
+      "height": 150,
+      "file": "00 总索引/MOC-总索引.md",
+      "color": "4"
+    },
+    {
+      "id": "spe00000000000010",
+      "type": "text",
+      "x": 60,
+      "y": 380,
+      "width": 560,
+      "height": 160,
+      "text": "# 内容页层\n\n笔记沿用「内容-」前缀，参与全仓统计与坏链审计。\n每篇内容页必须回链：来源页 + 专题页 + 分区 MOC + 总索引 + 图谱。",
+      "color": "5"
+    },
+    {
+      "id": "spe00000000000011",
+      "type": "text",
+      "x": 60,
+      "y": 780,
+      "width": 560,
+      "height": 160,
+      "text": "# 来源材料层\n\n笔记沿用「来源-」前缀，源文件存 D盘 每日追加文件\\共享知识层\\股票政治经济\\（E仓镜像同路径），台账 classification 记「股票、政治、经济」。",
+      "color": "2"
+    },
+    {
+      "id": "spe00000000000012",
+      "type": "file",
+      "x": 60,
+      "y": 380,
+      "width": 400,
+      "height": 150,
+      "file": "股票、政治、经济/内容-证监会上市公司信息披露常见问题解答（A股H股准则差异等六问）.md",
+      "color": "5"
+    },
+    {
+      "id": "spe00000000000013",
+      "type": "file",
+      "x": 60,
+      "y": 580,
+      "width": 400,
+      "height": 150,
+      "file": "股票、政治、经济/来源-证监会上市公司信息披露常见问题解答（A股H股准则差异等六问）.md",
+      "color": "2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "spee0000000000001",
+      "fromNode": "spe00000000000010",
+      "toNode": "spe00000000000006",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属主题"
+    },
+    {
+      "id": "spee0000000000002",
+      "fromNode": "spe00000000000011",
+      "toNode": "spe00000000000010",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "spee0000000000003",
+      "fromNode": "spe00000000000008",
+      "toNode": "spe00000000000007",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "分区入口"
+    },
+    {
+      "id": "spee0000000000004",
+      "fromNode": "spe00000000000007",
+      "toNode": "spe00000000000009",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "总索引登记"
+    },
+    {
+      "id": "spee0000000000005",
+      "fromNode": "spe00000000000013",
+      "toNode": "spe00000000000012",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "对应内容页"
+    },
+    {
+      "id": "spee0000000000006",
+      "fromNode": "spe00000000000012",
+      "toNode": "spe00000000000008",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "所属专题"
+    },
+    {
+      "id": "spee0000000000007",
+      "fromNode": "spe00000000000012",
+      "toNode": "spe00000000000007",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "left",
+      "toSide": "right",
+      "label": "分区入口"
+    }
+  ]
+}

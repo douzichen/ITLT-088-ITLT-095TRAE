@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "f6d07d99067f67c0",
+      "type": "group",
+      "x": 0,
+      "y": 20,
+      "width": 1460,
+      "height": 800,
+      "label": "税种分区导航（按税种搭建知识库基底）",
+      "color": "4"
+    },
+    {
+      "id": "84e45cc63cebbcfa",
+      "type": "file",
+      "x": 60,
+      "y": 80,
+      "width": 400,
+      "height": 150,
+      "file": "00 总索引/MOC-总索引.md",
+      "color": "4"
+    },
+    {
+      "id": "490476ba7a177d10",
+      "type": "text",
+      "x": 60,
+      "y": 340,
+      "width": 400,
+      "height": 180,
+      "text": "# 增值税\n已建立\n内容页 3 / 来源页 3 / 专题 1 / 图谱 1",
+      "color": "4"
+    },
+    {
+      "id": "75f1f54c432cccde",
+      "type": "text",
+      "x": 540,
+      "y": 340,
+      "width": 420,
+      "height": 180,
+      "text": "# 增值税知识图谱\n\n[[增值税知识图谱]]",
+      "color": "4"
+    },
+    {
+      "id": "a8f97ccacbe64744",
+      "type": "text",
+      "x": 1040,
+      "y": 340,
+      "width": 380,
+      "height": 180,
+      "text": "# 企业所得税\n已建立\n内容页 4 / 来源页 3 / 专题 1 / 图谱 1",
+      "color": "4"
+    },
+    {
+      "id": "cb2b3750123149c0",
+      "type": "text",
+      "x": 60,
+      "y": 580,
+      "width": 400,
+      "height": 180,
+      "text": "# 房产税、土地使用税\n待建立\n建目录 → 建 MOC → 建图谱",
+      "color": "5"
+    },
+    {
+      "id": "79e4a8a1e1df2e40",
+      "type": "text",
+      "x": 540,
+      "y": 580,
+      "width": 420,
+      "height": 180,
+      "text": "# 个人所得税\n已建立（2026-11-17）\n内容页 1 / 来源页 1 / 专题 1 / 图谱 1\n\n[[个人所得税知识图谱]]",
+      "color": "4"
+    },
+    {
+      "id": "b7b6a888a342914f",
+      "type": "text",
+      "x": 1040,
+      "y": 580,
+      "width": 380,
+      "height": 180,
+      "text": "# 印花税\n待建立\n建目录 → 建 MOC → 建图谱",
+      "color": "5"
+    },
+    {
+      "id": "60653adbc47016fb",
+      "type": "text",
+      "x": 1760,
+      "y": 80,
+      "width": 500,
+      "height": 560,
+      "text": "# 税种分区总规则\n\n1. 每个税种：目录 + `MOC-税种名` + `税种名知识图谱.canvas`\n2. 源文件永远留 `<企业项目目录>\\每日追加文件`，只迁生成笔记\n3. 存量不动，新增按税种入仓（路径 A，见 agent.md）\n4. **不把 `05 企业专区` 企业材料连进税种图谱**",
+      "color": "3"
+    },
+    {
+      "id": "da611c4281deefb2",
+      "type": "text",
+      "text": "# 企业所得税知识图谱\n\n[[企业所得税知识图谱]]",
+      "x": 2300,
+      "y": 860,
+      "width": 320,
+      "height": 120,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "bcf6a5f7cde4d770",
+      "fromNode": "84e45cc63cebbcfa",
+      "toNode": "490476ba7a177d10",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "已建立",
+      "color": "4"
+    },
+    {
+      "id": "62b4d2953759b340",
+      "fromNode": "84e45cc63cebbcfa",
+      "toNode": "a8f97ccacbe64744",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "规划中"
+    },
+    {
+      "id": "c895154a4a62dda3",
+      "fromNode": "84e45cc63cebbcfa",
+      "toNode": "cb2b3750123149c0",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "规划中"
+    },
+    {
+      "id": "0609218c101068fc",
+      "fromNode": "490476ba7a177d10",
+      "toNode": "75f1f54c432cccde",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "打开图谱",
+      "color": "4"
+    },
+    {
+      "id": "baaece8c8b831df1",
+      "fromNode": "490476ba7a177d10",
+      "toNode": "cb2b3750123149c0",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "color": "2"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# 机密/运行时数据：禁止入仓（见 docs/机密材料离线迁移清单.md）
+vault/.meta/processed-files.json
+vault/.meta/pdf-ocr-cache/
+vault/.meta/pdf-ocr-tmp/
+vault/.meta/*.bak*
+vault/**/attachments/
+*.pdf
+*.xlsx
+*.xls
+*.zip
+*.docx
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# 临时与缓存
+__pycache__/
+*.pyc
+.tmp_build/
+*.tmp
