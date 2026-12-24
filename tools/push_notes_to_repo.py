@@ -5,11 +5,13 @@
 安全边界（硬编码，不随参数改变）：
   - 不推送 2026赢科 原始 PDF/Excel/图片/zip/docx 等二进制
   - 不推送 .meta/processed-files.json 台账、pdf-ocr-cache/tmp、*.bak*
-  - 不推送 attachments 目录、.codebuddy、.obsidian、知识库同步镜像
+  - 不推送 attachments 目录、.obsidian、知识库同步镜像
+  - .codebuddy 默认排除；仅在显式传入 --include-codebuddy 时一次性原样同步
 
 用法：
   python push_notes_to_repo.py --dry-run
   python push_notes_to_repo.py --message "归档：xxx"
+  python push_notes_to_repo.py --include-codebuddy --message "vault: 推送 .codebuddy 备份区 985 文件（095 接手用）"
 """
 import argparse
 import io
@@ -73,9 +75,13 @@ def sync_vault(vault, repo):
     if os.path.exists(cr):
         changed += copy_if_changed(cr, os.path.join(dst_root, '.meta', 'company-registry.json'))
         seen.add(os.path.normpath(os.path.join('.meta', 'company-registry.json')))
-    # 删除源端已不存在的镜像文件（仅限 vault/ 内 md/canvas）
+    # 删除源端已不存在的镜像文件（仅限 vault/ 内 md/canvas；.codebuddy 由独立开关管理，不在此清理）
     removed = 0
     for root, dirs, files in os.walk(dst_root):
+        rel_dir = os.path.relpath(root, dst_root)
+        if rel_dir == '.codebuddy' or rel_dir.startswith('.codebuddy' + os.sep):
+            dirs[:] = []
+            continue
         for fn in files:
             if os.path.splitext(fn)[1].lower() not in KEEP_EXT and not (fn == 'company-registry.json' and os.path.basename(root) == '.meta'):
                 continue
@@ -85,6 +91,28 @@ def sync_vault(vault, repo):
                 removed += 1
     print('vault notes: total=%d changed=%d removed=%d' % (total, changed, removed))
     return changed + removed
+
+
+def sync_codebuddy(vault, repo):
+    """一次性开关：把 vault/.codebuddy 原样复制到 repo/vault/.codebuddy，保留相对路径与时间戳。"""
+    src_root = os.path.join(vault, '.codebuddy')
+    if not os.path.isdir(src_root):
+        print('codebuddy source not found: %s' % src_root)
+        return 0
+    dst_root = os.path.join(repo, 'vault', '.codebuddy')
+    changed = 0
+    total = 0
+    for root, dirs, files in os.walk(src_root):
+        dirs[:] = [d for d in dirs if d != 'attachments']
+        rel_root = os.path.relpath(root, src_root)
+        for fn in files:
+            rel = os.path.join(rel_root, fn) if rel_root != '.' else fn
+            src = os.path.join(root, fn)
+            dst = os.path.join(dst_root, rel)
+            total += 1
+            changed += copy_if_changed(src, dst)
+    print('codebuddy backup: total=%d changed=%d' % (total, changed))
+    return changed
 
 
 def sync_project(project, repo):
@@ -127,9 +155,12 @@ def main():
     ap.add_argument('--message', default='同步笔记：' + time.strftime('%Y-%m-%d %H:%M'))
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--no-push', action='store_true')
+    ap.add_argument('--include-codebuddy', action='store_true', help='一次性：原样同步 .codebuddy 备份区（默认排除）')
     args = ap.parse_args()
 
     n = sync_vault(args.vault, args.repo) + sync_project(args.project, args.repo)
+    if args.include_codebuddy:
+        n += sync_codebuddy(args.vault, args.repo)
     if args.dry_run:
         git(args.repo, 'add', '-A')
         git(args.repo, 'status', '--short')
